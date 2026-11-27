@@ -56,4 +56,4 @@ Tôi đặc biệt quan tâm đến nội dung về các hệ thống vận hàn
 - Học hỏi từ người có kinh nghiệm và trao đổi với cộng đồng có thể góp phần định hình tư duy kỹ thuật cũng như định hướng nghề nghiệp.
 
 ### Hình ảnh sự kiện
-![Ảnh sự kiện](/static/images/events/IMG_6232.jpeg)
+![Ảnh sự kiện](../../../images/events/IMG_6232.jpeg)

@@ -56,4 +56,4 @@ I found the focus on systems operating at global scale especially relevant to my
 - Learning from experienced practitioners and exchanging ideas with the community can help shape both technical judgment and career direction.
 
 ### Event image
-![event image](/static/images/events/IMG_6232.jpeg)
+![event image](../../images/events/IMG_6232.jpeg)

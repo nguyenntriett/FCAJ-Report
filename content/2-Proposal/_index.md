@@ -61,7 +61,7 @@ The optional AWS Elemental MediaConvert workshop exercise is a separate test flo
 - AI branch: DynamoDB `AccessLog` Streams → Lambda Anomaly Detection → Isolation Forest → DynamoDB `AnomalyAlert` and SNS email to administrators. EventBridge Scheduler invokes the same Lambda every five minutes as a fallback.
 
 **General diagram:**
-![](/static/images/2-Proposal/general.png)
+![](../images/2-Proposal/general.png)
 
 ### AWS Services Used
 - **AWS Lambda & AWS EventBridge:** Score playback activity with the Isolation Forest model; DynamoDB Streams are the primary trigger and EventBridge invokes the Lambda every five minutes as a fallback.

@@ -69,4 +69,4 @@ The sessions on Lambda Web Functions and Amazon SQS were especially connected to
 - Regular participation in technical and open-source communities can support both skill development and professional growth.
 
 ### Event image
-![event image](/static/images/events/IMG_6270.jpeg)
+![event image](../../images/events/IMG_6270.jpeg)

@@ -63,4 +63,4 @@ Các nội dung về bảo mật và AgentCore bổ sung góc nhìn về những
 - Để chuyển từ bản trình diễn AI sang hệ thống đáng tin cậy, cần quan tâm đến toàn bộ trải nghiệm và hạ tầng hỗ trợ.
 
 ### Hình ảnh sự kiện
-![Ảnh sự kiện](/static/images/events/IMG_6240.jpeg)
+![Ảnh sự kiện](../../../images/events/IMG_6240.jpeg)

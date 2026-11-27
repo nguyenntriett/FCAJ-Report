@@ -61,7 +61,7 @@ Tham dự **“Buildrathon Kickoff: Code the Future with CMC Global”** giúp t
 
 #### Một số hình ảnh tại sự kiện
 
-![Ảnh sự kiện 1](/static/images/events/IMG_6402.jpeg)
+![Ảnh sự kiện 1](../../../images/events/IMG_6402.jpeg)
 
 
 > Nhìn chung, sự kiện giúp tôi có thêm động lực tiếp tục học về Cloud và AI, đồng thời nhắc tôi luôn gắn việc tìm hiểu công nghệ với nhu cầu thực tế và kế hoạch phát triển nghề nghiệp của bản thân.

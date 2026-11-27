@@ -60,7 +60,7 @@ Bài thực hành AWS Elemental MediaConvert tùy chọn là luồng kiểm th�
 **Luồng Playback:** Học viên → Cognito JWT → CloudFront → ALB → ECS (kiểm tra JWT, cấp playback token 2 giờ, ghi `AccessLog` vào DynamoDB) → Manifest và khóa AES-128 → Segment tải từ S3 qua presigned URL 60 giây → HLS Player → Watermark động hiển thị user ID và IP.
 **Nhánh AI:** DynamoDB Streams của `AccessLog` → Lambda Anomaly Detection → Isolation Forest → DynamoDB `AnomalyAlert` và email SNS cho quản trị viên. EventBridge Scheduler gọi cùng Lambda mỗi 5 phút làm trigger dự phòng.
 **Sơ đồ tổng thể:**
-![Sơ đồ kiến trúc SecureLearn](/static/images/2-Proposal/general.png)  
+![Sơ đồ kiến trúc SecureLearn](../../images/2-Proposal/general.png)
 
 ### Các dịch vụ AWS sử dụng
 - **Amazon ECS Fargate, Amazon ECR & Application Load Balancer:** Chạy backend Spring Boot, API, xác thực JWT Cognito, playback token và xử lý video bằng FFmpeg.

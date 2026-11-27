@@ -63,4 +63,4 @@ The security and AgentCore discussions complemented the demonstration by focusin
 - Moving from an AI demonstration to a dependable system requires attention to the whole experience and its supporting infrastructure.
 
 ### Event image
-![event image](/static/images/events/IMG_6240.jpeg)
+![event image](../../images/events/IMG_6240.jpeg)

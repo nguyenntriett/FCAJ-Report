@@ -60,7 +60,7 @@ I especially valued the chance to consider several perspectives within one event
 
 #### Some event photos
 
-![Event photo](/static/images/events/IMG_6402.jpeg)
+![Event photo](../../images/events/IMG_6402.jpeg)
 
 
 > Overall, the event encouraged me to keep learning about Cloud and AI and reminded me to connect my exploration of technology with real-world needs and my own career-development plans.

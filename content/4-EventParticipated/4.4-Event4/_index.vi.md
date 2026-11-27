@@ -70,4 +70,4 @@ Các nội dung về Lambda Web Functions và Amazon SQS đặc biệt gần v�
 
 
 ### Hình ảnh sự kiện
-![Ảnh sự kiện](/static/images/events/IMG_6270.jpeg)
+![Ảnh sự kiện](../../../images/events/IMG_6270.jpeg)
