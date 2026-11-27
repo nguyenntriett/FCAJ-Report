@@ -9,7 +9,7 @@ chapter: false
 # Internship Report
 
 ### Student Information:
-&emsp; **Full Name:** Nguyen Minh Triết
+&emsp; **Full Name:** Nguyen Minh Triet
 
 &emsp; **Phone Number:** 0903718068
 
