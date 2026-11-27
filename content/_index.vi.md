@@ -26,7 +26,7 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ 14/09/2026 đến 14/12/2026
 
-![Ảnh đại diện của bạn](/static/images/avatar.jpg)
+![Ảnh đại diện của bạn](../images/avatar.jpg)
 
 
 
