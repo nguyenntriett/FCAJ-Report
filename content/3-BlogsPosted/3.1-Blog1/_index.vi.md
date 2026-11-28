@@ -1,3 +1,10 @@
+---
+title: "Bài blog 1"
+weight: 1
+chapter: false
+pre: " <b> 3.1. </b> "
+---
+
 # Bảo mật AWS: Không tin cậy mặc định & Đặc quyền tối thiểu
 Trong nhiều hệ thống mạng truyền thống, bảo mật thường được thiết lập dựa trên ranh giới mạng. Điều này có nghĩa là nếu bạn ở bên trong mạng nội bộ, bạn sẽ được tin cậy theo mặc định. Dù cách tiếp cận này khá đơn giản, nó không còn đủ an toàn trong môi trường đám mây hiện đại. Nếu kẻ tấn công vượt qua được vành đai bên ngoài, toàn bộ hệ thống có thể bị xâm nhập hoàn toàn do thiếu các lớp bảo vệ chặt chẽ bên trong.
 Trong quá trình tìm hiểu AWS, mình đã đọc được một số tài liệu thú vị về việc triển khai kiến trúc Zero Trust (Không tin cậy mặc định) và nguyên lý Least Privilege (Đặc quyền tối thiểu). Các bài viết này (bao gồm một bài từ AWS Builder Center xuất bản vào tháng 9 năm 2026) đi sâu vào cách chuyển dịch từ tin cậy dựa trên mạng sang tin cậy dựa trên danh tính. Điều khiến mình thấy đặc biệt cuốn hút là việc giải quyết bài toán này không dựa vào một dịch vụ đơn lẻ nào; thay vào đó, nó kết hợp nhiều dịch vụ AWS thành một hệ thống phòng thủ đa lớp hoàn chỉnh.

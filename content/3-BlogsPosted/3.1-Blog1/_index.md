@@ -1,3 +1,10 @@
+---
+title: "Blog 1"
+weight: 1
+chapter: false
+pre: " <b> 3.1. </b> "
+---
+
 # AWS Security: Zero Trust & Least Privilege
 In many traditional network systems, security is often established based on network boundaries. This means that if you are inside the internal network, you are trusted by default. While this approach is quite simple, it is no longer secure enough in a modern cloud environment. If an attacker manages to bypass the outer perimeter, the system can be fully compromised due to the lack of strict protection layers inside.
 While exploring AWS, I came across some interesting documents regarding the implementation of Zero Trust architecture and the principle of Least Privilege. These articles (including one from AWS Builder Center published in September 2026) dive deep into how to shift from network-based trust to identity-based trust. What I found particularly fascinating is that solving this challenge does not rely on a single service; rather, it combines multiple AWS services into a complete, multi-layered defense system.

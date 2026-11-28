@@ -1,7 +1,7 @@
 ---
 title: "Bài blog 3"
 date: 2026-09-26
-weight: 1
+weight: 3
 chapter: false
 pre: " <b> 3.3. </b> "
 ---
